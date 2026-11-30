@@ -16,5 +16,3 @@ At the prompt of a Claude Code terminal session:
 From a shell: `claude plugin install brain-dump --marketplace blandodelu-pixel/brain-dump`
 
 In the desktop app: click + next to the prompt box, then Plugins, Add marketplace with `blandodelu-pixel/brain-dump`, then Add plugin.
-
-The repository is private, so your machine needs a git credential for github.com (an SSH key, or `gh auth login` then `gh auth setup-git`).
