@@ -1,0 +1,5 @@
+{
+  "name": "brain-dump",
+  "owner": { "name": "blandodelu-pixel" },
+  "plugins": [{ "name": "brain-dump", "source": "./" }]
+}
